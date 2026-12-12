@@ -1,0 +1,1094 @@
+{
+ "note": "저축필승 샘플 데이터. 모든 이름·금액은 지어낸 것입니다.",
+ "user": "홍길동",
+ "today": "2026-12-12",
+ "methods": [
+  "남색카드",
+  "필승체크카드",
+  "입출금통장"
+ ],
+ "transactions": [
+  {
+   "id": "t120",
+   "date": "2026-12-11",
+   "time": "13:57",
+   "store": "모퉁이카페 2호점",
+   "amount": 4500,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t119",
+   "date": "2026-12-11",
+   "time": "10:11",
+   "store": "모두편의점",
+   "amount": 9400,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t118",
+   "date": "2026-12-11",
+   "time": "09:00",
+   "store": "푸른관리사무소 관리비",
+   "amount": 182000,
+   "type": "expense",
+   "method": "입출금통장"
+  },
+  {
+   "id": "t117",
+   "date": "2026-12-10",
+   "time": "14:25",
+   "store": "시내버스",
+   "amount": 1500,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t116",
+   "date": "2026-12-10",
+   "time": "12:19",
+   "store": "온기분식",
+   "amount": 6200,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t115",
+   "date": "2026-12-10",
+   "time": "10:00",
+   "store": "필승상사 급여",
+   "amount": 3200000,
+   "type": "income",
+   "method": "입출금통장"
+  },
+  {
+   "id": "t114",
+   "date": "2026-12-10",
+   "time": "09:00",
+   "store": "누리텔레콤 통신요금",
+   "amount": 64900,
+   "type": "expense",
+   "method": "입출금통장"
+  },
+  {
+   "id": "t113",
+   "date": "2026-12-09",
+   "time": "17:29",
+   "store": "달빛카페",
+   "amount": 6400,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t112",
+   "date": "2026-12-09",
+   "time": "16:12",
+   "store": "새벽마트",
+   "amount": 25600,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t111",
+   "date": "2026-12-09",
+   "time": "15:45",
+   "store": "온기분식",
+   "amount": 6900,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t110",
+   "date": "2026-12-09",
+   "time": "13:06",
+   "store": "결뷰티 화장품",
+   "amount": 38600,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t109",
+   "date": "2026-12-08",
+   "time": "14:04",
+   "store": "별빛시네마",
+   "amount": 19900,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t108",
+   "date": "2026-12-08",
+   "time": "10:42",
+   "store": "모두편의점",
+   "amount": 5100,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t107",
+   "date": "2026-12-08",
+   "time": "06:00",
+   "store": "누리은행 예금이자",
+   "amount": 59320,
+   "type": "income",
+   "method": "입출금통장"
+  },
+  {
+   "id": "t106",
+   "date": "2026-12-06",
+   "time": "19:23",
+   "store": "바다식당",
+   "amount": 15900,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t105",
+   "date": "2026-12-06",
+   "time": "14:33",
+   "store": "제이앤케이",
+   "amount": 23800,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t104",
+   "date": "2026-12-06",
+   "time": "11:36",
+   "store": "솔바람 가구점",
+   "amount": 189000,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t103",
+   "date": "2026-12-05",
+   "time": "19:12",
+   "store": "모퉁이카페 2호점",
+   "amount": 4500,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t102",
+   "date": "2026-12-05",
+   "time": "11:33",
+   "store": "모두편의점",
+   "amount": 8400,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t101",
+   "date": "2026-12-05",
+   "time": "09:00",
+   "store": "스트림플러스 구독료",
+   "amount": 13900,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t100",
+   "date": "2026-12-03",
+   "time": "19:37",
+   "store": "새벽마트",
+   "amount": 181700,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t099",
+   "date": "2026-12-03",
+   "time": "09:16",
+   "store": "온누리약국",
+   "amount": 23400,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t098",
+   "date": "2026-12-02",
+   "time": "20:54",
+   "store": "시내버스",
+   "amount": 1500,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t097",
+   "date": "2026-12-02",
+   "time": "20:36",
+   "store": "모퉁이카페 2호점",
+   "amount": 4400,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t096",
+   "date": "2026-12-01",
+   "time": "08:10",
+   "store": "엄마 용돈",
+   "amount": 200000,
+   "type": "income",
+   "method": "입출금통장"
+  },
+  {
+   "id": "t095",
+   "date": "2026-11-30",
+   "time": "16:45",
+   "store": "한그릇 국수",
+   "amount": 8200,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t094",
+   "date": "2026-11-28",
+   "time": "19:53",
+   "store": "김밥공방",
+   "amount": 3500,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t093",
+   "date": "2026-11-27",
+   "time": "15:34",
+   "store": "모범택시",
+   "amount": 14800,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t092",
+   "date": "2026-11-26",
+   "time": "22:35",
+   "store": "시내버스",
+   "amount": 1500,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t091",
+   "date": "2026-11-26",
+   "time": "22:13",
+   "store": "결뷰티 화장품",
+   "amount": 18100,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t090",
+   "date": "2026-11-25",
+   "time": "13:31",
+   "store": "달빛카페",
+   "amount": 6200,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t089",
+   "date": "2026-11-23",
+   "time": "10:28",
+   "store": "바다식당",
+   "amount": 10300,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t088",
+   "date": "2026-11-22",
+   "time": "19:55",
+   "store": "골목마트",
+   "amount": 8400,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t087",
+   "date": "2026-11-22",
+   "time": "18:26",
+   "store": "소소상회",
+   "amount": 20900,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t086",
+   "date": "2026-11-22",
+   "time": "15:41",
+   "store": "소소상회",
+   "amount": 16000,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t085",
+   "date": "2026-11-21",
+   "time": "20:42",
+   "store": "시내버스",
+   "amount": 1500,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t084",
+   "date": "2026-11-21",
+   "time": "16:01",
+   "store": "지하철 교통",
+   "amount": 1550,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t083",
+   "date": "2026-11-20",
+   "time": "06:00",
+   "store": "누리은행 예금이자",
+   "amount": 51880,
+   "type": "income",
+   "method": "입출금통장"
+  },
+  {
+   "id": "t082",
+   "date": "2026-11-19",
+   "time": "22:01",
+   "store": "소소상회",
+   "amount": 14700,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t081",
+   "date": "2026-11-19",
+   "time": "20:38",
+   "store": "시내버스",
+   "amount": 1500,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t080",
+   "date": "2026-11-19",
+   "time": "16:51",
+   "store": "바다식당",
+   "amount": 10700,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t079",
+   "date": "2026-11-19",
+   "time": "08:20",
+   "store": "소소상회",
+   "amount": 15100,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t078",
+   "date": "2026-11-18",
+   "time": "20:25",
+   "store": "제이앤케이",
+   "amount": 35300,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t077",
+   "date": "2026-11-18",
+   "time": "13:27",
+   "store": "소소상회",
+   "amount": 27500,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t076",
+   "date": "2026-11-18",
+   "time": "07:12",
+   "store": "새벽마트",
+   "amount": 61100,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t075",
+   "date": "2026-11-17",
+   "time": "21:42",
+   "store": "골목마트",
+   "amount": 8800,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t074",
+   "date": "2026-11-15",
+   "time": "22:55",
+   "store": "새벽마트",
+   "amount": 44300,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t073",
+   "date": "2026-11-15",
+   "time": "17:00",
+   "store": "모두편의점",
+   "amount": 8000,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t072",
+   "date": "2026-11-15",
+   "time": "15:42",
+   "store": "소소상회",
+   "amount": 20000,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t071",
+   "date": "2026-11-15",
+   "time": "11:37",
+   "store": "달빛카페",
+   "amount": 6200,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t070",
+   "date": "2026-11-14",
+   "time": "12:34",
+   "store": "한그릇 국수",
+   "amount": 9600,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t069",
+   "date": "2026-11-13",
+   "time": "19:04",
+   "store": "온기분식",
+   "amount": 5400,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t068",
+   "date": "2026-11-12",
+   "time": "20:32",
+   "store": "모퉁이카페 2호점",
+   "amount": 8300,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t067",
+   "date": "2026-11-11",
+   "time": "20:03",
+   "store": "모두편의점",
+   "amount": 7200,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t066",
+   "date": "2026-11-11",
+   "time": "12:11",
+   "store": "달빛카페",
+   "amount": 4100,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t065",
+   "date": "2026-11-11",
+   "time": "11:21",
+   "store": "오후세시 카페",
+   "amount": 11100,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t064",
+   "date": "2026-11-11",
+   "time": "09:00",
+   "store": "푸른관리사무소 관리비",
+   "amount": 182000,
+   "type": "expense",
+   "method": "입출금통장"
+  },
+  {
+   "id": "t063",
+   "date": "2026-11-10",
+   "time": "10:45",
+   "store": "제이앤케이",
+   "amount": 19000,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t062",
+   "date": "2026-11-10",
+   "time": "10:00",
+   "store": "필승상사 급여",
+   "amount": 3200000,
+   "type": "income",
+   "method": "입출금통장"
+  },
+  {
+   "id": "t061",
+   "date": "2026-11-10",
+   "time": "09:00",
+   "store": "누리텔레콤 통신요금",
+   "amount": 64900,
+   "type": "expense",
+   "method": "입출금통장"
+  },
+  {
+   "id": "t060",
+   "date": "2026-11-09",
+   "time": "17:26",
+   "store": "모퉁이카페 2호점",
+   "amount": 7400,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t059",
+   "date": "2026-11-08",
+   "time": "21:30",
+   "store": "온누리약국",
+   "amount": 18700,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t058",
+   "date": "2026-11-08",
+   "time": "18:10",
+   "store": "새벽마트",
+   "amount": 67600,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t057",
+   "date": "2026-11-08",
+   "time": "17:06",
+   "store": "골목마트",
+   "amount": 14100,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t056",
+   "date": "2026-11-08",
+   "time": "12:26",
+   "store": "새벽마트",
+   "amount": 60700,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t055",
+   "date": "2026-11-07",
+   "time": "17:31",
+   "store": "모범택시",
+   "amount": 15200,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t054",
+   "date": "2026-11-07",
+   "time": "17:28",
+   "store": "달빛카페",
+   "amount": 6800,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t053",
+   "date": "2026-11-06",
+   "time": "13:17",
+   "store": "오후세시 카페",
+   "amount": 5700,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t052",
+   "date": "2026-11-05",
+   "time": "21:05",
+   "store": "골목마트",
+   "amount": 8900,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t051",
+   "date": "2026-11-05",
+   "time": "19:11",
+   "store": "모퉁이카페 2호점",
+   "amount": 7500,
+   "type": "expense",
+   "method": "남색카드",
+   "cancelled": true
+  },
+  {
+   "id": "t050",
+   "date": "2026-11-05",
+   "time": "15:07",
+   "store": "바다식당",
+   "amount": 11000,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t049",
+   "date": "2026-11-05",
+   "time": "09:00",
+   "store": "스트림플러스 구독료",
+   "amount": 13900,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t048",
+   "date": "2026-11-04",
+   "time": "18:57",
+   "store": "광역버스",
+   "amount": 2900,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t047",
+   "date": "2026-11-04",
+   "time": "14:37",
+   "store": "한그릇 국수",
+   "amount": 11000,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t046",
+   "date": "2026-11-04",
+   "time": "10:31",
+   "store": "모래시계 여행사",
+   "amount": 342000,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t045",
+   "date": "2026-11-02",
+   "time": "21:50",
+   "store": "광역버스",
+   "amount": 2900,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t044",
+   "date": "2026-11-02",
+   "time": "18:21",
+   "store": "지하철 교통",
+   "amount": 1550,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t043",
+   "date": "2026-11-02",
+   "time": "13:38",
+   "store": "새벽마트",
+   "amount": 130550,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t042",
+   "date": "2026-11-01",
+   "time": "08:10",
+   "store": "엄마 용돈",
+   "amount": 200000,
+   "type": "income",
+   "method": "입출금통장"
+  },
+  {
+   "id": "t041",
+   "date": "2026-10-31",
+   "time": "22:08",
+   "store": "달빛카페",
+   "amount": 6300,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t040",
+   "date": "2026-10-29",
+   "time": "21:18",
+   "store": "골목마트",
+   "amount": 30900,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t039",
+   "date": "2026-10-29",
+   "time": "17:31",
+   "store": "별빛시네마",
+   "amount": 15900,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t038",
+   "date": "2026-10-28",
+   "time": "22:42",
+   "store": "달빛카페",
+   "amount": 7000,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t037",
+   "date": "2026-10-28",
+   "time": "16:04",
+   "store": "모퉁이카페 2호점",
+   "amount": 4600,
+   "type": "expense",
+   "method": "남색카드",
+   "cancelled": true
+  },
+  {
+   "id": "t036",
+   "date": "2026-10-28",
+   "time": "08:31",
+   "store": "새벽마트",
+   "amount": 49300,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t035",
+   "date": "2026-10-27",
+   "time": "17:02",
+   "store": "새벽마트",
+   "amount": 54700,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t034",
+   "date": "2026-10-27",
+   "time": "08:49",
+   "store": "모퉁이카페 2호점",
+   "amount": 5400,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t033",
+   "date": "2026-10-23",
+   "time": "09:51",
+   "store": "온기분식",
+   "amount": 6000,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t032",
+   "date": "2026-10-22",
+   "time": "14:00",
+   "store": "모범택시",
+   "amount": 16000,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t031",
+   "date": "2026-10-22",
+   "time": "13:17",
+   "store": "달빛카페",
+   "amount": 4500,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t030",
+   "date": "2026-10-21",
+   "time": "20:34",
+   "store": "달빛카페",
+   "amount": 5600,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t029",
+   "date": "2026-10-21",
+   "time": "10:27",
+   "store": "모범택시",
+   "amount": 20000,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t028",
+   "date": "2026-10-20",
+   "time": "06:00",
+   "store": "누리은행 예금이자",
+   "amount": 48210,
+   "type": "income",
+   "method": "입출금통장"
+  },
+  {
+   "id": "t027",
+   "date": "2026-10-18",
+   "time": "19:50",
+   "store": "모래시계 여행사",
+   "amount": 128000,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t026",
+   "date": "2026-10-18",
+   "time": "18:36",
+   "store": "제이앤케이",
+   "amount": 11500,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t025",
+   "date": "2026-10-16",
+   "time": "19:11",
+   "store": "광역버스",
+   "amount": 2900,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t024",
+   "date": "2026-10-15",
+   "time": "21:57",
+   "store": "광역버스",
+   "amount": 2900,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t023",
+   "date": "2026-10-15",
+   "time": "08:12",
+   "store": "달빛카페",
+   "amount": 7200,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t022",
+   "date": "2026-10-13",
+   "time": "19:59",
+   "store": "오후세시 카페",
+   "amount": 11400,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t021",
+   "date": "2026-10-12",
+   "time": "15:40",
+   "store": "시내버스",
+   "amount": 1500,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t020",
+   "date": "2026-10-11",
+   "time": "09:28",
+   "store": "새벽마트",
+   "amount": 21100,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t019",
+   "date": "2026-10-11",
+   "time": "09:00",
+   "store": "푸른관리사무소 관리비",
+   "amount": 182000,
+   "type": "expense",
+   "method": "입출금통장"
+  },
+  {
+   "id": "t018",
+   "date": "2026-10-10",
+   "time": "18:10",
+   "store": "달빛카페",
+   "amount": 6900,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t017",
+   "date": "2026-10-10",
+   "time": "10:00",
+   "store": "필승상사 급여",
+   "amount": 3200000,
+   "type": "income",
+   "method": "입출금통장"
+  },
+  {
+   "id": "t016",
+   "date": "2026-10-10",
+   "time": "09:01",
+   "store": "새벽마트",
+   "amount": 59800,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t015",
+   "date": "2026-10-10",
+   "time": "09:00",
+   "store": "누리텔레콤 통신요금",
+   "amount": 64900,
+   "type": "expense",
+   "method": "입출금통장"
+  },
+  {
+   "id": "t014",
+   "date": "2026-10-10",
+   "time": "07:28",
+   "store": "달빛카페",
+   "amount": 4100,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t013",
+   "date": "2026-10-09",
+   "time": "17:38",
+   "store": "새벽마트",
+   "amount": 16200,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t012",
+   "date": "2026-10-09",
+   "time": "12:16",
+   "store": "골목마트",
+   "amount": 11500,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t011",
+   "date": "2026-10-08",
+   "time": "18:36",
+   "store": "모두편의점",
+   "amount": 5700,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t010",
+   "date": "2026-10-07",
+   "time": "14:16",
+   "store": "시내버스",
+   "amount": 1500,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t009",
+   "date": "2026-10-06",
+   "time": "16:00",
+   "store": "달빛카페",
+   "amount": 7200,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t008",
+   "date": "2026-10-05",
+   "time": "09:00",
+   "store": "스트림플러스 구독료",
+   "amount": 13900,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t007",
+   "date": "2026-10-04",
+   "time": "14:53",
+   "store": "광역버스",
+   "amount": 2900,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t006",
+   "date": "2026-10-04",
+   "time": "07:41",
+   "store": "결뷰티 화장품",
+   "amount": 14700,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t005",
+   "date": "2026-10-04",
+   "time": "07:34",
+   "store": "결뷰티 화장품",
+   "amount": 17900,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t004",
+   "date": "2026-10-03",
+   "time": "14:25",
+   "store": "새벽마트",
+   "amount": 65000,
+   "type": "expense",
+   "method": "남색카드"
+  },
+  {
+   "id": "t003",
+   "date": "2026-10-03",
+   "time": "07:25",
+   "store": "온기분식",
+   "amount": 6300,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t002",
+   "date": "2026-10-01",
+   "time": "17:32",
+   "store": "오후세시 카페",
+   "amount": 6000,
+   "type": "expense",
+   "method": "필승체크카드"
+  },
+  {
+   "id": "t001",
+   "date": "2026-10-01",
+   "time": "08:10",
+   "store": "엄마 용돈",
+   "amount": 200000,
+   "type": "income",
+   "method": "입출금통장"
+  }
+ ]
+}
