@@ -1,0 +1,9 @@
+// 저축필승: static-assets-only Cloudflare Worker. Only files in ./public are served.
+{
+  "name": "jeochuk-pilseung",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "single-page-application"
+  }
+}
